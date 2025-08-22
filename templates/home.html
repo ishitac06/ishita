@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Home</title>
+    <link rel="stylesheet" href="{% static  'style/style.css' %}">
+</head>
+<style>
+    #home::selection{
+        text-align: center;
+    }
+</style>
+<body>
+
+
+<nav>
+    <ul>
+        <li><a href="{% url 'home' %}">Ishita</a></li>
+        <li>
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'about' %}">About</a>
+            <a href="{% url 'project' %}">Projects</a>
+            <a href="{% url 'contact' %}">Contact</a>
+        </li>
+    </ul>
+</nav>
+<div class="background">
+  <div class="wave wave1"></div>
+  <div class="wave wave2"></div>
+  <div class="wave wave3"></div>
+</div>
+
+<div class="container">
+    <h1>Welcome to My Portfolio</h1>
+    <p>This is my personal portfolio website showcasing my work and skills.</p>
+</div>
+<img src="{% static 'images/images.jpg' %}" alt="">
+<div class="container2">
+ <h1>Hi, I’m Ishita Chopra</h1>
+        <h3>Full Stack Developer | Web Enthusiast | Problem Solver</h3>
+        <p>I build clean, functional, and creative web experiences.</p>
+</div>
+       
+     
+
+
+    
+</body>
+</html>

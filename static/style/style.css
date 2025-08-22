@@ -1,0 +1,129 @@
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+}
+
+nav {
+  background-color: #333;
+  padding: 10px 20px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul li {
+  margin: 0 15px;
+  padding: 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 20px;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+.container {
+  padding: 50px;
+  text-align: center;
+}
+
+.container2 {
+  padding: 50px;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+}
+
+p {
+  color: #555;
+}
+
+img {
+  margin-left: 500px;
+  width: 300px;
+  /* set width */
+  height: auto;
+  /* keep aspect ratio */
+  border: 2px solid black;
+  border-radius: 8px;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f5f5;
+  /* soft base */
+}
+
+.background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+
+/* Wave Shapes */
+.wave {
+  position: absolute;
+  bottom: 0;
+  width: 200%;
+  height: 40%;
+  background: rgba(173, 216, 230, 0.4);
+  border-radius: 100%;
+  animation: waveMove 8s ease-in-out infinite alternate;
+}
+
+.wave1 {
+  left: -50%;
+  animation-delay: 0s;
+}
+
+.wave2 {
+  left: -70%;
+  background: rgba(255, 182, 193, 0.4);
+  animation-delay: 2s;
+}
+
+.wave3 {
+  left: -60%;
+  background: rgba(255, 255, 224, 0.4);
+  animation-delay: 4s;
+}
+
+@keyframes waveMove {
+  0% {
+    transform: translateX(0) translateY(0);
+  }
+
+  100% {
+    transform: translateX(-25%) translateY(-10px);
+  }
+}
+
+/* Title styling */
+.title {
+  position: relative;
+  text-align: center;
+  top: 40%;
+  font-size: 2.5rem;
+  color: #333;
+}
